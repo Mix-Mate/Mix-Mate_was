@@ -2,16 +2,13 @@
 
 <img width="100%" alt="표지" src="https://github.com/user-attachments/assets/5e707b57-3ea8-41de-937f-35d1ed19365b" />
 
- [📎MixMate URL](https://mix-mate-web.vercel.app/
-)
-
 > MixMate는 참가자 모집과 자동 조 편성, 술게임·대화 주제 추천, MVP·2차 참여 투표를 하나의 흐름으로 연결하는 모임 운영 서비스입니다.   
 운영자는 모임의 진행을 관리하고, 참가자는 자신의 조와 다음 활동을 확인하며 자연스럽게 어울릴 수 있습니다.  
  <br/>
 
-현재 학생들을 상대로 실사용 운영중입니다.
+학생들을 대상으로 실제 운영했으며, 현재는 서비스를 종료했습니다.
 
-실사용 운영 및 유지보수 : 2026.09.05 ~
+실사용 운영 및 유지보수 : 2026.09.05 ~ 2026.12.21
 
 [![Java](https://img.shields.io/badge/Java-17-orange?logo=openjdk)](.)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.3-6DB33F?logo=springboot)](.)
